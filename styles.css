@@ -1,0 +1,106 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.6;
+  background-color: #0f172a;
+  color: #e5e7eb;
+  font-size: 16px;
+}
+
+a:focus-visible,
+button:focus-visible {
+  outline: 3px solid #facc15;
+  outline-offset: 4px;
+}
+
+.hero p,
+.cta p {
+  max-width: 65ch;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+
+
+/* HERO */
+.hero {
+  text-align: center;
+  padding: 4rem 1rem;
+  background: linear-gradient(135deg, #020617, #0f172a);
+}
+
+.hero h1 {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+.hero p {
+  margin-bottom: 2rem;
+  font-size: 1.2rem;
+}
+
+/* BOTÓN */
+.btn-primary {
+  background-color: #22c55e;
+  color: #052e16;
+  padding: 0.8rem 1.5rem;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 4px;
+}
+
+/* BENEFICIOS */
+.benefits {
+  padding: 3rem 1rem;
+  text-align: center;
+}
+
+.benefit {
+  margin-top: 2rem;
+}
+
+.benefit img {
+  max-width: 120px;
+  height: auto;
+}
+
+
+/* CTA FINAL */
+.cta {
+  background-color: #16a34a;
+  color: #022c22;
+  text-align: center;
+  padding: 4rem 1rem;
+}
+
+.cta h2 {
+  margin-bottom: 1rem;
+}
+
+.cta p {
+  margin-bottom: 2rem;
+  font-size: 1.1rem;
+}
+
+.cta .btn-primary {
+  display: inline-block;
+  margin-top: 1.5rem;
+}
+.btn-primary:hover {
+  background-color: #4ade80;
+  transform: translateY(-1px);
+}
+
+
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 1rem;
+  font-size: 0.9rem;
+}
